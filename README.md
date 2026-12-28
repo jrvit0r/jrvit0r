@@ -1,17 +1,17 @@
 # Olá, eu sou o João Vitor 👋
 
-**Analista de Supply Chain** · Análise de dados, IA e automação · Minas Gerais
+**Analista de Supply Chain Jr** · BI e análise de dados · Minas Gerais
 
-Trabalho melhorando os processos de compras e criando visões estratégicas em BI, para que a área decida com base em dados.
+Apoio as áreas de **compras, originação de grãos e almoxarifado**, melhorando processos e criando visões em BI para que cada uma decida com base em dados.
 
 Comecei na área fiscal e cheguei aos dados automatizando tarefas repetitivas.
 
 **Meu foco hoje:** evoluir em análise de dados e usar IA para automatizar análises, com menos trabalho manual e mais tempo para decidir.
 
 **O que eu faço**
-- Análise de dados de compras
-- Dashboards e indicadores estratégicos
-- Melhoria de processos e automação de rotinas
+- Dashboards e KPIs para compras, originação de grãos e almoxarifado
+- Análise de dados para a tomada de decisão
+- Otimização de processos e automação de rotinas
 
 **Ferramentas:** Power BI · SQL · Python · Excel
 
